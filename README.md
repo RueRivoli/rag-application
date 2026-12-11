@@ -1,11 +1,13 @@
-Rag application to be tested on French Code Civil 
+This projet consists of testing different Rag technics on French Code Civil 
 
-Test different Rag methods:
+RAG methods:
 
 1. Naive Rag or Vanilla Rag:
-    The "Code Civil" is split in chunks with an overlap
-    For a question on the Civil Code, the question is assimilated to a vector
-    and we look for the n closest articles to that question inside the chroma collection
+    The Code Civil is split in chunks with an overlap
+    For a question on the Civil Code assimilated to a vector
+    We retrieve for the n-closest CODE CIVIL articles to the question
+    The results are sent as a context into an anthropic agent.
 
-2. Re-ranker
-    We retrieve 30-50 article candidates and a second model (BAAI/bge-reranker-v2-m3, multilingual), reads again each pair question/article and keeps the 8 best.
+3. Re-ranker
+    We retrieve 40 article candidates
+    A second model (BAAI/bge-reranker-v2-m3, multilingual), reads again each pair question/article and keeps the 8 best.
